@@ -1,7 +1,7 @@
 - Support time-based rolling window
   - do not support count-based rolling window
 
-- Add `BucketPeriod` the struct `Settings`:
+- Add `BucketPeriod` to the struct `Settings`:
 
 ```go
 type Settings struct {
