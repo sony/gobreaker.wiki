@@ -37,9 +37,9 @@ type BucketCounts struct {
 	ConsecutiveFailures  uint32
 }
 ```
-- `Counts` holds the totals of all the `BucketCounts`:
+- the struct `Counts` holds the totals of all the `BucketCounts`:
 
-```
+```go
 type Counts struct {
 	Requests             uint32
 	TotalSuccesses       uint32
