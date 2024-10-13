@@ -37,7 +37,8 @@ type BucketCounts struct {
 	ConsecutiveFailures  uint32
 }
 ```
-- The existing struct `Counts` holds the totals of all the `BucketCounts`:
+- The existing struct `Counts` holds the totals of all the `BucketCounts`.
+  - But `ConsecutiveSuccesses` and `ConsecutiveFailures` are reset to 0 when adding 0
 
 ```go
 type Counts struct {
