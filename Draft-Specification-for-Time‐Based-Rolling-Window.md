@@ -38,7 +38,7 @@ type BucketCounts struct {
 }
 ```
 - The existing struct `Counts` holds the totals of all the `BucketCounts`.
-  - Sum up `ConsecutiveSuccesses` and `ConsecutiveFailures` only if their values are the same as `Requests`
+  - Sum up `ConsecutiveSuccesses`/`ConsecutiveFailures` only if its value is the same as `Requests`
 
 ```go
 type Counts struct {
