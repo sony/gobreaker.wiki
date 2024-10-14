@@ -3,7 +3,7 @@
   - Add ReadyToClose to specify the condition of the transition from Half-Open to Close
   - Add ReadyToReopen to specify the condition of the transition from Half-Open to Open
 
-```
+```go
 type Settings struct {
 	Name          string
 	Interval      time.Duration
