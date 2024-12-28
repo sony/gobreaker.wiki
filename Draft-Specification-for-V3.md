@@ -1,3 +1,7 @@
+- Use interface
+```
+type CircuitBreaker[T any] interface
+```
 - Make all the conditions of state transitions customizable
   - Replace ReadyToTrip with ReadyToOpen
   - Add ReadyToClose to specify the condition of the transition from Half-Open to Close
