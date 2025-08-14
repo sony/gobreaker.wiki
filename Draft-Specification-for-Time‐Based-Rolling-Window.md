@@ -8,7 +8,7 @@ type Settings struct {
 	Name          string
 	MaxRequests   uint32
 	Interval      time.Duration
-        BucketPeriod  time.Duration
+	BucketPeriod  time.Duration
 	Timeout       time.Duration
 	ReadyToTrip   func(counts Counts) bool
 	OnStateChange func(name string, from State, to State)
