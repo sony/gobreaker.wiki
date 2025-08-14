@@ -23,8 +23,8 @@ type Settings struct {
     `CircuitBreaker` doesn't clear the internal `Counts` during the closed state.
 
 - Adjust the value of `Interval` to be an integer multiple of `BucketPeriod`:  
-  `Internal` = (`Internal` + `BucketPeriod` - 1) / `BucketPeriod` * `BucketPeriod`  
-  `numBuckets` = `Internal` /  `BucketPeriod`
+  `Interval` = (`Interval` + `BucketPeriod` - 1) / `BucketPeriod` * `BucketPeriod`  
+  `numBuckets` = `Interval` /  `BucketPeriod`
 
 - Each bucket has `BucketCounts`:
 
