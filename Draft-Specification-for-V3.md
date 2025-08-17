@@ -7,7 +7,7 @@ type CircuitBreaker[T any] interface
   - Add ReadyToClose to specify the condition of the transition from Half-Open to Close
   - Add ReadyToReopen to specify the condition of the transition from Half-Open to Open
 
-- Add Counts as a parameter of OnStateChange to get the last counts before the State change
+- Add Counts as a parameter of OnStateChange to get the last counts before the state change
 
 
 ```go
