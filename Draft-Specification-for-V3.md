@@ -7,6 +7,9 @@ type CircuitBreaker[T any] interface
   - Add ReadyToClose to specify the condition of the transition from Half-Open to Close
   - Add ReadyToReopen to specify the condition of the transition from Half-Open to Open
 
+- Add Counts as a parameter of OnStateChange to get the last counts before the State change
+
+
 ```go
 type Settings struct {
 	Name          string
@@ -15,7 +18,7 @@ type Settings struct {
 	ReadyToOpen   func(counts Counts) bool
 	ReadyToClose  func(counts Counts) bool
 	ReadyToReopen func(counts Counts) bool
-	OnStateChange func(name string, from State, to State)
+	OnStateChange func(name string, from State, to State, counts Counts)
 	IsSuccessful  func(err error) bool
 }
 ```
