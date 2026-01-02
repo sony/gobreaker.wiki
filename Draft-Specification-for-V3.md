@@ -1,7 +1,9 @@
 - Use interface
+
 ```
 type CircuitBreaker[T any] interface
 ```
+
 - Make all the conditions of state transitions customizable
   - Call a callback every time Counts changes
     - Even when only Requests increases (accepting a new request)
@@ -11,11 +13,13 @@ type CircuitBreaker[T any] interface
   - Remove MaxRequests
 
 - Count in-flight requests
+  - Add TotalInFlights to Counts
+  - Replace Requests with TotalRequests
 
 ```go
 type Counts struct {
 	TotalRequests        uint32
-        TotalInFlights       uint32
+	TotalInFlights       uint32
 	TotalSuccesses       uint32
 	TotalFailures        uint32
 	TotalExclusions      uint32
@@ -23,7 +27,6 @@ type Counts struct {
 	ConsecutiveFailures  uint32
 }
 ```
-
 
 - Add Counts as a parameter of OnStateChange to get the last counts before the state change
 
