@@ -10,6 +10,13 @@ type CircuitBreaker[T any] interface
   - Add ReadyToReopen to specify the condition of the transition from Half-Open to Open
   - Remove MaxRequests
 
+- Count in-flight requests
+
+```go
+type 
+```
+
+
 - Add Counts as a parameter of OnStateChange to get the last counts before the state change
 
 
