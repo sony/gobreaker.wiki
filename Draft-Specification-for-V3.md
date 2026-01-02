@@ -21,7 +21,7 @@
   	TotalRequests        uint32
   	TotalInFlights       uint32
   	TotalSuccesses       uint32
-    	TotalFailures        uint32
+  	TotalFailures        uint32
   	TotalExclusions      uint32
   	ConsecutiveSuccesses uint32
   	ConsecutiveFailures  uint32
