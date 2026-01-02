@@ -40,8 +40,8 @@
   	ReadyToOpen   func(counts Counts) bool
   	ReadyToClose  func(counts Counts) bool
   	ReadyToReopen func(counts Counts) bool
-  	OnStateChange func(name string, from State, to State, counts Counts)
   	IsSuccessful  func(err error) bool
   	IsExcluded    func(err error) bool
+  	OnStateChange func(name string, from State, to State, counts Counts)
   }
   ```
