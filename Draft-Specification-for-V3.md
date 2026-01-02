@@ -13,7 +13,15 @@ type CircuitBreaker[T any] interface
 - Count in-flight requests
 
 ```go
-type 
+type Counts struct {
+	TotalRequests        uint32
+        TotalInFlights       uint32
+	TotalSuccesses       uint32
+	TotalFailures        uint32
+	TotalExclusions      uint32
+	ConsecutiveSuccesses uint32
+	ConsecutiveFailures  uint32
+}
 ```
 
 
