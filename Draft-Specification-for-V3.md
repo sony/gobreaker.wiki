@@ -4,8 +4,9 @@ type CircuitBreaker[T any] interface
 ```
 - Make all the conditions of state transitions customizable
   - Call a callback every time Counts changes
-  - Replace ReadyToTrip with ReadyToOpen for the transition from Close to Open
-  - Add ReadyToClose to specify the condition of the transition from Half-Open to Close
+    - Even when only Requests increases (accepting a new request)
+  - Replace ReadyToTrip with ReadyToOpen for the transition from Closed to Open
+  - Add ReadyToClose to specify the condition of the transition from Half-Open to Closed
   - Add ReadyToReopen to specify the condition of the transition from Half-Open to Open
   - Remove MaxRequests
 
